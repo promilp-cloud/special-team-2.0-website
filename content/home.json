@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "badge": "Serving premium clients in USA, EU & beyond",
+    "headline": "Stop losing time and material.<br><span class=\"text-blue-400\">Get the right program the first time.</span>",
+    "subheadline": "Universal offline programming for any press brake. Hybrid tooling via industrial 3D printing. Audits that save real money.",
+    "cta_primary": "Request your free audit",
+    "cta_secondary": "See how we cut tooling costs by 70%"
+  },
+  "services": {
+    "tagline": "WHAT WE DELIVER",
+    "title": "High-impact services.<br>Zero guesswork.",
+    "intro": "We don't sell drawings. We sell reduced downtime, lower material waste and production-ready technology.",
+    "items": [
+      {
+        "icon": "cogs",
+        "title": "Universal Press Brake Programming",
+        "description": "We program any brand of press brake using SigmaBend's extensive post-processor library. Your machines keep running — no matter which one is free.",
+        "bullets": [
+          "Offline programming for TRUMPF, LVD, Amada, Bystronic, Salvagnini and 100+ others",
+          "Instant switch between machines when one goes down",
+          "Full NC code + setup sheets delivered remotely"
+        ]
+      },
+      {
+        "icon": "print",
+        "title": "Hybrid Engineering & Tooling",
+        "description": "Combine classical sheet metal know-how with industrial 3D printed polymer dies. Solve impossible bends fast and for a fraction of traditional tooling costs.",
+        "bullets": [
+          "Design & simulate custom dies in SolidWorks / Creo",
+          "Print high-strength polymer tools (PA6-CF, ULTEM) in days",
+          "Typical 60-70% cost reduction vs steel tooling"
+        ]
+      },
+      {
+        "icon": "search",
+        "title": "CAD/CAM Audits & Optimization",
+        "description": "We analyze your parts holistically — geometry, material utilization, bending technology, and machine constraints — then deliver optimized production documentation.",
+        "bullets": [
+          "Material waste reduction through smart technology selection",
+          "Full process documentation ready for production",
+          "Compliance with EN 15085 and other demanding standards"
+        ]
+      }
+    ]
+  },
+  "proof": {
+    "tag": "REAL RESULTS • REAL CALCULATIONS",
+    "title": "Inżynieria Hybrydowa w praktyce",
+    "subtitle": "Hybrid Engineering in Practice",
+    "intro1": "Client needed a deep bend with a non-standard internal radius <strong class=\"text-white\">R35 mm</strong> on premium brushed <strong class=\"text-white\">1.5 mm stainless steel (AISI 304)</strong>. Length of bend: <strong class=\"text-white\">400 mm</strong>.",
+    "intro2": "Traditional approach: order a custom steel die — 4–6 weeks and several thousand euros.",
+    "conclusion_title": "OUR AUDIT CONCLUSION",
+    "force_per_mm": "24.54",
+    "force_per_mm_unit": "N/mm",
+    "force_per_mm_label": "Force per mm of bend length",
+    "total_force": "1.0 ton (9.8 kN)",
+    "total_force_detail": "at optimal V=50 mm die opening.",
+    "result_text": "This data proves a high-performance 3D-printed polymer die is completely safe and reduces tooling cost by <span class=\"font-semibold text-emerald-400\">~70%</span> with delivery in <span class=\"font-semibold\">3 days</span> instead of weeks.",
+    "cta": "Get the same result for your part",
+    "image": "images/bending-audit.jpg",
+    "image_caption": "CALCULATED IN SPECIALIZED BENDING SOFTWARE — READY FOR PRODUCTION"
+  },
+  "hybrid": {
+    "title": "3D printed tooling that actually works on the shop floor.",
+    "description": "Precision polymer dies engineered for real press forces. Designed in CAD, validated with force calculations, printed in industrial-grade materials.",
+    "features": [
+      "Accurate force simulation before printing",
+      "Optimized layer orientation for compression loads",
+      "Compatible with standard press brake tooling holders",
+      "Perfect surface finish on premium stainless"
+    ],
+    "image": "images/printed-die.jpg"
+  },
+  "security": {
+    "tag": "TRUST BUILT FOR CORPORATE AND DEFENSE CLIENTS",
+    "title": "Security & Confidentiality First",
+    "items": [
+      {
+        "icon": "shield-halved",
+        "title": "Zero-Access Encrypted Exchange",
+        "text": "All file exchange occurs via end-to-end encrypted platforms (Proton Drive and equivalent). Your designs never leave secure, access-controlled environments."
+      },
+      {
+        "icon": "file-contract",
+        "title": "NDA Before Any Data",
+        "text": "We sign strict Non-Disclosure Agreements before receiving any geometry. No model enters our systems without legal protection."
+      },
+      {
+        "icon": "user-shield",
+        "title": "Defense-Grade Experience",
+        "text": "Our lead engineer has designed components for military-grade information security systems and holds ABW security clearance. We understand high-stakes confidentiality."
+      }
+    ],
+    "footer_note": "Remote desktop access also available — files never leave your infrastructure if required."
+  },
+  "about": {
+    "tag": "THE TEAM BEHIND THE RESULTS",
+    "title": "17 years of hard manufacturing experience.<br>Precision that speaks for itself.",
+    "p1": "We combine deep, hands-on knowledge of production machinery (press brakes, CNC, industrial 3D printing) with advanced CAD/CAM expertise and the ability to deliver complete, production-ready technology packages remotely.",
+    "p2": "Special Team 2.0 is designed for manufacturers who are tired of cheap overseas files that fail on the shop floor and cost them far more in the end.",
+    "team_card": {
+      "name": "Special Team 2.0",
+      "subtitle": "International Remote Engineering Office",
+      "details": [
+        "CAD/CAM • SigmaBend • Hybrid Tooling",
+        "Rail • Defense • Precision sheet metal • Mechatronics",
+        "Value-based pricing",
+        "100% remote"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Ready to stop wasting money on bad bends?",
+    "subtitle": "Send us the most difficult detail you're struggling with. We'll run a free technical audit and show you exactly how much you can save.",
+    "form_cta": "Send request for free audit",
+    "disclaimer": "We reply within 24h. All initial discussions protected by NDA."
+  },
+  "footer": {
+    "copyright": "© 2026 Special Team 2.0. Premium remote engineering.",
+    "links": ["Privacy", "NDA template available"],
+    "location": "Poland • Serving global clients"
+  },
+  "images": {
+    "logo": "images/logo.jpg",
+    "hero_bg": "images/hero-bg.jpg",
+    "bending_audit": "images/bending-audit.jpg",
+    "printed_die": "images/printed-die.jpg"
+  }
+}

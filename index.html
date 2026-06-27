@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Team 2.0 | Premium Remote Engineering &amp; Press Brake Programming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --navy: #0A2540;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .premium-nav {
+            backdrop-filter: blur(12px);
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+        }
+
+        .tech-card {
+            transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .nav-link {
+            transition: color 0.1s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .engineering-bg {
+            background-image: linear-gradient(rgba(10, 37, 64, 0.75), rgba(10, 37, 64, 0.85));
+        }
+
+        .case-study-img {
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+        }
+
+        .metric {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+
+        .premium-btn {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .premium-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 15px -3px rgb(59 130 246 / 0.3), 0 4px 6px -4px rgb(59 130 246 / 0.3);
+        }
+
+        .value-prop {
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200">
+    <!-- Navigation -->
+    <nav class="premium-nav bg-slate-950/90 border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-x-3">
+                    <img src="images/logo.jpg" data-cms="images.logo" alt="Special Team 2.0" class="h-10 w-auto rounded-lg" onerror="this.style.display='none'">
+                    <div>
+                        <div class="font-display text-2xl tracking-tighter font-semibold">Special Team 2.0</div>
+                        <div class="text-[10px] text-slate-500 -mt-1 tracking-[1.5px]">ENGINEERING PARTNERS</div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#services" class="nav-link text-slate-300 hover:text-white">Services</a>
+                    <a href="#proof" class="nav-link text-slate-300 hover:text-white">Proof</a>
+                    <a href="#security" class="nav-link text-slate-300 hover:text-white">Security</a>
+                    <a href="#about" class="nav-link text-slate-300 hover:text-white">About</a>
+                </div>
+                
+                <div class="flex items-center gap-x-4">
+                    <a href="#contact" 
+                       class="hidden sm:block px-5 py-2.5 text-sm font-semibold rounded-xl border border-slate-700 hover:bg-slate-900 transition-colors">
+                        Talk to us
+                    </a>
+                    <a href="#contact" 
+                       class="premium-btn px-6 py-2.5 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-xl text-sm">
+                        Request Free Audit
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[100dvh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="images/hero-bg.jpg" data-cms="images.hero_bg" alt="" class="w-full h-full object-cover opacity-50" onerror="this.style.display='none'">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/80 to-slate-950"></div>
+        </div>
+        
+        <div class="relative max-w-5xl mx-auto px-6 pt-10 pb-16 text-center">
+            <div class="inline-flex items-center gap-x-2 px-4 py-1 rounded-full bg-slate-900 border border-slate-800 text-sm font-medium mb-6">
+                <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                <span class="text-emerald-400" data-cms="hero.badge">Serving premium clients in USA, EU &amp; beyond</span>
+            </div>
+            
+            <h1 class="font-display text-6xl md:text-7xl tracking-tighter font-semibold leading-[1.05] mb-6" data-cms="hero.headline">
+                Stop losing time and material.<br>
+                <span class="text-blue-400">Get the right program the first time.</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-2xl text-slate-300 mb-10" data-cms="hero.subheadline">
+                Universal offline programming for any press brake. 
+                Hybrid tooling via industrial 3D printing. 
+                Audits that save real money.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#contact" 
+                   class="premium-btn w-full sm:w-auto px-10 py-4 bg-white text-slate-950 hover:bg-slate-100 font-semibold text-lg rounded-2xl flex items-center justify-center gap-x-3">
+                    <span data-cms="hero.cta_primary">Request your free audit</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#proof" 
+                   class="w-full sm:w-auto px-8 py-4 border border-slate-700 hover:bg-slate-900 font-medium text-lg rounded-2xl flex items-center justify-center gap-x-2">
+                    <span data-cms="hero.cta_secondary">See how we cut tooling costs by 70%</span>
+                </a>
+            </div>
+            
+            <div class="mt-14 flex flex-wrap justify-center items-center gap-x-8 gap-y-4 text-sm text-slate-400">
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>SigmaBend + full machine database</span></div>
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>SolidWorks • Creo • TRUMPF • LVD • others</span></div>
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>17+ years heavy industry experience</span></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="max-w-7xl mx-auto px-6 pt-16 pb-24">
+        <div class="text-center mb-14">
+            <div class="uppercase tracking-[3px] text-blue-400 text-xs font-semibold mb-2" data-cms="services.tagline">WHAT WE DELIVER</div>
+            <h2 class="section-header text-white" data-cms="services.title">High-impact services.<br>Zero guesswork.</h2>
+            <p class="mt-4 max-w-lg mx-auto text-lg text-slate-400" data-cms="services.intro">We don't sell drawings. We sell reduced downtime, lower material waste and production-ready technology.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Service 1 -->
+            <div class="tech-card bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-cogs text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3" data-cms="services.items[0].title">Universal Press Brake Programming</h3>
+                <p class="value-prop text-slate-300 mb-6" data-cms="services.items[0].description">We program any brand of press brake using SigmaBend's extensive post-processor library. Your machines keep running — no matter which one is free.</p>
+                <ul class="space-y-2 text-sm text-slate-300">
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[0].bullets[0]">Offline programming for TRUMPF, LVD, Amada, Bystronic, Salvagnini and 100+ others</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[0].bullets[1]">Instant switch between machines when one goes down</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[0].bullets[2]">Full NC code + setup sheets delivered remotely</span></li>
+                </ul>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="tech-card bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-print text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3" data-cms="services.items[1].title">Hybrid Engineering &amp; Tooling</h3>
+                <p class="value-prop text-slate-300 mb-6" data-cms="services.items[1].description">Combine classical sheet metal know-how with industrial 3D printed polymer dies. Solve impossible bends fast and for a fraction of traditional tooling costs.</p>
+                <ul class="space-y-2 text-sm text-slate-300">
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[1].bullets[0]">Design &amp; simulate custom dies in SolidWorks / Creo</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[1].bullets[1]">Print high-strength polymer tools (PA6-CF, ULTEM) in days</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[1].bullets[2]">Typical 60-70% cost reduction vs steel tooling</span></li>
+                </ul>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="tech-card bg-slate-900 border border-slate-800 rounded-3xl p-8">
+                <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-search text-3xl text-blue-400"></i>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight mb-3" data-cms="services.items[2].title">CAD/CAM Audits &amp; Optimization</h3>
+                <p class="value-prop text-slate-300 mb-6" data-cms="services.items[2].description">We analyze your parts holistically — geometry, material utilization, bending technology, and machine constraints — then deliver optimized production documentation.</p>
+                <ul class="space-y-2 text-sm text-slate-300">
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[2].bullets[0]">Material waste reduction through smart technology selection</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[2].bullets[1]">Full process documentation ready for production</span></li>
+                    <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-emerald-400"></i> <span data-cms="services.items[2].bullets[2]">Compliance with EN 15085 and other demanding standards</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof / Case Study -->
+    <section id="proof" class="bg-slate-900 border-y border-slate-800 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-x-12 items-center">
+                <div class="md:col-span-7 mb-10 md:mb-0">
+                    <div class="uppercase tracking-widest text-blue-400 text-xs font-bold mb-3" data-cms="proof.tag">REAL RESULTS • REAL CALCULATIONS</div>
+                    <h2 class="section-header tracking-tighter" data-cms="proof.title">Inżynieria Hybrydowa w praktyce</h2>
+                    <h3 class="text-3xl text-slate-400 tracking-tight mt-1" data-cms="proof.subtitle">Hybrid Engineering in Practice</h3>
+                    
+                    <div class="mt-8 space-y-5 text-lg">
+                        <p class="text-slate-200" data-cms="proof.intro1">Client needed a deep bend with a non-standard internal radius <strong class="text-white">R35 mm</strong> on premium brushed <strong class="text-white">1.5 mm stainless steel (AISI 304)</strong>. Length of bend: <strong class="text-white">400 mm</strong>.</p>
+                        
+                        <p class="text-slate-200" data-cms="proof.intro2">Traditional approach: order a custom steel die — 4–6 weeks and several thousand euros.</p>
+                        
+                        <div class="bg-slate-950 border border-slate-700 rounded-2xl p-5 text-sm">
+                            <div class="font-semibold text-emerald-400 mb-1" data-cms="proof.conclusion_title">OUR AUDIT CONCLUSION</div>
+                            <div class="flex items-baseline gap-2">
+                                <div>
+                                    <span class="text-5xl font-semibold tabular-nums text-white" data-cms="proof.force_per_mm">24.54</span>
+                                    <span class="text-xl text-slate-400" data-cms="proof.force_per_mm_unit"> N/mm</span>
+                                </div>
+                                <div class="text-sm leading-tight text-slate-400" data-cms="proof.force_per_mm_label">Force per mm of bend length</div>
+                            </div>
+                            <div class="mt-1 text-slate-400">Total required force only <span class="font-semibold text-white" data-cms="proof.total_force">1.0 ton (9.8 kN)</span> <span data-cms="proof.total_force_detail">at optimal V=50 mm die opening.</span></div>
+                        </div>
+                        
+                        <p class="text-xl font-medium" data-cms="proof.result_text">This data proves a high-performance 3D-printed polymer die is completely safe and reduces tooling cost by <span class="font-semibold text-emerald-400">~70%</span> with delivery in <span class="font-semibold">3 days</span> instead of weeks.</p>
+                    </div>
+                    
+                    <div class="mt-8 flex gap-4">
+                        <a href="#contact" class="premium-btn inline-flex items-center gap-x-2 px-8 py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold">
+                            <span data-cms="proof.cta">Get the same result for your part</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- The key visual the user was asking for -->
+                <div class="md:col-span-5">
+                    <div class="relative">
+                        <img src="images/bending-audit.jpg" 
+                             data-cms="proof.image"
+                             alt="Bending Force Audit - 1.5mm stainless, R35, 24.54 N/mm" 
+                             class="case-study-img w-full rounded-3xl border border-slate-700">
+                        <div class="absolute bottom-4 right-4 bg-slate-950/90 border border-slate-600 text-xs px-3 py-1.5 rounded-xl font-medium flex items-center gap-x-2">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Verified calculation</span>
+                        </div>
+                    </div>
+                    <div class="text-center mt-3 text-xs text-slate-500 tracking-wider" data-cms="proof.image_caption">CALCULATED IN SPECIALIZED BENDING SOFTWARE — READY FOR PRODUCTION</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hybrid Visual Example -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+        <div class="flex flex-col lg:flex-row gap-8 items-center">
+            <div class="flex-1">
+                <h3 class="font-display text-3xl tracking-tight mb-3" data-cms="hybrid.title">3D printed tooling that actually works on the shop floor.</h3>
+                <p class="text-lg text-slate-400" data-cms="hybrid.description">Precision polymer dies engineered for real press forces. Designed in CAD, validated with force calculations, printed in industrial-grade materials.</p>
+                
+                <div class="mt-8 grid grid-cols-2 gap-4 text-sm">
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-emerald-400 mt-1"></i>
+                        <div data-cms="hybrid.features[0]">Accurate force simulation before printing</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-emerald-400 mt-1"></i>
+                        <div data-cms="hybrid.features[1]">Optimized layer orientation for compression loads</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-emerald-400 mt-1"></i>
+                        <div data-cms="hybrid.features[2]">Compatible with standard press brake tooling holders</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fa-solid fa-check-circle text-emerald-400 mt-1"></i>
+                        <div data-cms="hybrid.features[3]">Perfect surface finish on premium stainless</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex-1">
+                <img src="images/printed-die.jpg" data-cms="hybrid.image" alt="3D printed polymer press brake die next to bent stainless steel part" 
+                     class="rounded-3xl border border-slate-800 shadow-xl w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section id="security" class="bg-slate-900 border-y border-slate-800 py-20">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <div class="inline text-blue-400 text-xs tracking-[3px] font-semibold" data-cms="security.tag">TRUST BUILT FOR CORPORATE AND DEFENSE CLIENTS</div>
+                <h2 class="section-header mt-2" data-cms="security.title">Security &amp; Confidentiality First</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 text-sm">
+                <div class="bg-slate-950 border border-slate-700 p-7 rounded-3xl">
+                    <i class="fa-solid fa-shield-halved text-2xl text-blue-400 mb-5"></i>
+                    <div class="font-semibold text-lg mb-2" data-cms="security.items[0].title">Zero-Access Encrypted Exchange</div>
+                    <p class="text-slate-400" data-cms="security.items[0].text">All file exchange occurs via end-to-end encrypted platforms (Proton Drive and equivalent). Your designs never leave secure, access-controlled environments.</p>
+                </div>
+                
+                <div class="bg-slate-950 border border-slate-700 p-7 rounded-3xl">
+                    <i class="fa-solid fa-file-contract text-2xl text-blue-400 mb-5"></i>
+                    <div class="font-semibold text-lg mb-2" data-cms="security.items[1].title">NDA Before Any Data</div>
+                    <p class="text-slate-400" data-cms="security.items[1].text">We sign strict Non-Disclosure Agreements before receiving any geometry. No model enters our systems without legal protection.</p>
+                </div>
+                
+                <div class="bg-slate-950 border border-slate-700 p-7 rounded-3xl">
+                    <i class="fa-solid fa-user-shield text-2xl text-blue-400 mb-5"></i>
+                    <div class="font-semibold text-lg mb-2" data-cms="security.items[2].title">Defense-Grade Experience</div>
+                    <p class="text-slate-400" data-cms="security.items[2].text">Our lead engineer has designed components for military-grade information security systems and holds ABW security clearance. We understand high-stakes confidentiality.</p>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center text-sm text-slate-400" data-cms="security.footer_note">
+                Remote desktop access also available — files never leave your infrastructure if required.
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Team -->
+    <section id="about" class="max-w-5xl mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-5 gap-x-12 gap-y-10 items-center">
+            <div class="md:col-span-3">
+                <div class="uppercase tracking-widest text-xs text-blue-400 font-semibold mb-1" data-cms="about.tag">THE TEAM BEHIND THE RESULTS</div>
+                <h2 class="section-header" data-cms="about.title">17 years of hard manufacturing experience.<br>Precision that speaks for itself.</h2>
+                
+                <div class="mt-7 text-lg text-slate-300 space-y-5">
+                    <p data-cms="about.p1">We combine deep, hands-on knowledge of production machinery (press brakes, CNC, industrial 3D printing) with advanced CAD/CAM expertise and the ability to deliver complete, production-ready technology packages remotely.</p>
+                    <p data-cms="about.p2">Special Team 2.0 is designed for manufacturers who are tired of cheap overseas files that fail on the shop floor and cost them far more in the end.</p>
+                </div>
+            </div>
+            
+            <div class="md:col-span-2 bg-slate-900 border border-slate-700 rounded-3xl p-8 text-sm">
+                <div class="flex items-center gap-x-3 mb-6">
+                    <div class="w-10 h-10 rounded-xl bg-slate-700 flex items-center justify-center text-xl font-bold">ST</div>
+                    <div>
+                        <div class="font-semibold" data-cms="about.team_card.name">Special Team 2.0</div>
+                        <div class="text-xs text-slate-400" data-cms="about.team_card.subtitle">International Remote Engineering Office</div>
+                    </div>
+                </div>
+                
+                <ul class="space-y-3">
+                    <li class="flex justify-between"><span class="text-slate-400">Core expertise</span> <span class="font-medium" data-cms="about.team_card.details[0]">CAD/CAM • SigmaBend • Hybrid Tooling</span></li>
+                    <li class="flex justify-between"><span class="text-slate-400">Sectors served</span> <span class="font-medium" data-cms="about.team_card.details[1]">Rail • Defense • Precision sheet metal • Mechatronics</span></li>
+                    <li class="flex justify-between"><span class="text-slate-400">Model</span> <span class="font-medium" data-cms="about.team_card.details[2]">Value-based pricing</span></li>
+                    <li class="flex justify-between"><span class="text-slate-400">Delivery</span> <span class="font-medium" data-cms="about.team_card.details[3]">100% remote</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="contact" class="bg-gradient-to-b from-slate-900 to-slate-950 border-t border-slate-800 py-16">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-semibold tracking-tight" data-cms="contact.title">Ready to stop wasting money on bad bends?</h2>
+            <p class="mt-3 text-xl text-slate-300" data-cms="contact.subtitle">Send us the most difficult detail you're struggling with. We'll run a free technical audit and show you exactly how much you can save.</p>
+            
+            <div class="mt-8 max-w-md mx-auto">
+                <form onsubmit="handleSubmit(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <input type="text" id="name" placeholder="Your name" required 
+                               class="bg-slate-900 border border-slate-700 focus:border-blue-500 placeholder:text-slate-500 text-white rounded-2xl px-5 py-3.5 text-sm focus:outline-none">
+                        <input type="email" id="email" placeholder="Work email" required 
+                               class="bg-slate-900 border border-slate-700 focus:border-blue-500 placeholder:text-slate-500 text-white rounded-2xl px-5 py-3.5 text-sm focus:outline-none">
+                    </div>
+                    
+                    <input type="text" id="company" placeholder="Company &amp; country" required 
+                           class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 placeholder:text-slate-500 text-white rounded-2xl px-5 py-3.5 text-sm focus:outline-none">
+                    
+                    <textarea id="details" rows="3" placeholder="Describe the problem or attach a brief description of the part (we will send a secure upload link after initial contact)" 
+                              class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 placeholder:text-slate-500 text-white rounded-3xl px-5 py-3.5 text-sm focus:outline-none"></textarea>
+                    
+                    <button type="submit"
+                            class="premium-btn w-full py-4 text-lg bg-blue-600 hover:bg-blue-500 font-semibold rounded-2xl">
+                        <span data-cms="contact.form_cta">Send request for free audit</span>
+                    </button>
+                </form>
+                
+                <p class="mt-4 text-xs text-slate-500" data-cms="contact.disclaimer">We reply within 24h. All initial discussions protected by NDA.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800 py-8 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-y-2">
+            <div data-cms="footer.copyright">© 2026 Special Team 2.0. Premium remote engineering.</div>
+            <div class="flex gap-x-6">
+                <a href="#" class="hover:text-slate-400">Privacy</a>
+                <a href="#" class="hover:text-slate-400">NDA template available</a>
+                <span data-cms="footer.location">Poland • Serving global clients</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#3b82f6');
+        }
+        
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const company = document.getElementById('company').value;
+            
+            // In real use: integrate with Formspree / Netlify / custom backend
+            const message = `Thank you, ${name}. Your request has been received.\n\nWe will send you a secure Proton Drive link for uploading the model within the next few hours.\n\nBest regards,\nSpecial Team 2.0`;
+            
+            alert(message);
+            
+            // Reset form
+            e.target.reset();
+            
+            // Optional: scroll to top or show success banner
+            setTimeout(() => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 1500);
+        }
+        
+        // Smooth scroll for nav links
+        function setupSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+        }
+        
+        // Keyboard support etc
+        function init() {
+            initializeTailwind();
+            setupSmoothScroll();
+            setupCMSHydration();
+            
+            // Easter egg: console hint
+            console.log('%c[Special Team 2.0] Site ready. Use /admin for CMS.', 'color:#475569');
+        }
+        
+        // === CMS Hydration (loads content/home.json and updates data-cms elements) ===
+        async function setupCMSHydration() {
+            try {
+                const res = await fetch('content/home.json');
+                if (!res.ok) return; // fallback to static content
+                
+                const data = await res.json();
+                
+                // Helper to set text or HTML
+                function setContent(selector, value) {
+                    const el = document.querySelector(selector);
+                    if (!el || value === undefined) return;
+                    
+                    if (el.tagName === 'IMG') {
+                        if (value) el.src = value;
+                    } else {
+                        // Use innerHTML for fields that may contain HTML (headline, result_text etc.)
+                        el.innerHTML = value;
+                    }
+                }
+                
+                // Hero
+                setContent('[data-cms="hero.badge"]', data.hero?.badge);
+                setContent('[data-cms="hero.headline"]', data.hero?.headline);
+                setContent('[data-cms="hero.subheadline"]', data.hero?.subheadline);
+                setContent('[data-cms="hero.cta_primary"]', data.hero?.cta_primary);
+                setContent('[data-cms="hero.cta_secondary"]', data.hero?.cta_secondary);
+                
+                // Services
+                setContent('[data-cms="services.tagline"]', data.services?.tagline);
+                setContent('[data-cms="services.title"]', data.services?.title);
+                setContent('[data-cms="services.intro"]', data.services?.intro);
+                
+                // Services items (0,1,2)
+                for (let i = 0; i < 3; i++) {
+                    const item = data.services?.items?.[i];
+                    if (!item) continue;
+                    setContent(`[data-cms="services.items[${i}].title"]`, item.title);
+                    setContent(`[data-cms="services.items[${i}].description"]`, item.description);
+                    if (item.bullets) {
+                        for (let b = 0; b < 3; b++) {
+                            setContent(`[data-cms="services.items[${i}].bullets[${b}]"]`, item.bullets[b]);
+                        }
+                    }
+                }
+                
+                // Proof
+                const proof = data.proof || {};
+                setContent('[data-cms="proof.tag"]', proof.tag);
+                setContent('[data-cms="proof.title"]', proof.title);
+                setContent('[data-cms="proof.subtitle"]', proof.subtitle);
+                setContent('[data-cms="proof.intro1"]', proof.intro1);
+                setContent('[data-cms="proof.intro2"]', proof.intro2);
+                setContent('[data-cms="proof.conclusion_title"]', proof.conclusion_title);
+                setContent('[data-cms="proof.force_per_mm"]', proof.force_per_mm);
+                setContent('[data-cms="proof.force_per_mm_unit"]', proof.force_per_mm_unit);
+                setContent('[data-cms="proof.force_per_mm_label"]', proof.force_per_mm_label);
+                setContent('[data-cms="proof.total_force"]', proof.total_force);
+                setContent('[data-cms="proof.total_force_detail"]', proof.total_force_detail);
+                setContent('[data-cms="proof.result_text"]', proof.result_text);
+                setContent('[data-cms="proof.cta"]', proof.cta);
+                setContent('[data-cms="proof.image_caption"]', proof.image_caption);
+                if (proof.image) setContent('[data-cms="proof.image"]', proof.image);
+                
+                // Hybrid
+                const hybrid = data.hybrid || {};
+                setContent('[data-cms="hybrid.title"]', hybrid.title);
+                setContent('[data-cms="hybrid.description"]', hybrid.description);
+                if (hybrid.features) {
+                    hybrid.features.forEach((f, i) => {
+                        setContent(`[data-cms="hybrid.features[${i}]"]`, f);
+                    });
+                }
+                if (hybrid.image) setContent('[data-cms="hybrid.image"]', hybrid.image);
+                
+                // Security
+                const sec = data.security || {};
+                setContent('[data-cms="security.tag"]', sec.tag);
+                setContent('[data-cms="security.title"]', sec.title);
+                setContent('[data-cms="security.footer_note"]', sec.footer_note);
+                
+                if (sec.items) {
+                    sec.items.forEach((item, i) => {
+                        setContent(`[data-cms="security.items[${i}].title"]`, item.title);
+                        setContent(`[data-cms="security.items[${i}].text"]`, item.text);
+                    });
+                }
+                
+                // About
+                const about = data.about || {};
+                setContent('[data-cms="about.tag"]', about.tag);
+                setContent('[data-cms="about.title"]', about.title);
+                setContent('[data-cms="about.p1"]', about.p1);
+                setContent('[data-cms="about.p2"]', about.p2);
+                setContent('[data-cms="about.team_card.name"]', about.team_card?.name);
+                setContent('[data-cms="about.team_card.subtitle"]', about.team_card?.subtitle);
+                
+                // Contact
+                const contact = data.contact || {};
+                setContent('[data-cms="contact.title"]', contact.title);
+                setContent('[data-cms="contact.subtitle"]', contact.subtitle);
+                setContent('[data-cms="contact.form_cta"]', contact.form_cta);
+                setContent('[data-cms="contact.disclaimer"]', contact.disclaimer);
+                
+                // Footer
+                const footer = data.footer || {};
+                setContent('[data-cms="footer.copyright"]', footer.copyright);
+                setContent('[data-cms="footer.location"]', footer.location);
+                
+                // Global images
+                const imgs = data.images || {};
+                if (imgs.logo) setContent('[data-cms="images.logo"]', imgs.logo);
+                if (imgs.hero_bg) setContent('[data-cms="images.hero_bg"]', imgs.hero_bg);
+                if (imgs.bending_audit) setContent('[data-cms="images.bending_audit"]', imgs.bending_audit);
+                if (imgs.printed_die) setContent('[data-cms="images.printed_die"]', imgs.printed_die);
+                
+                console.log('%c[CMS] Content hydrated from content/home.json', 'color:#22c55e');
+            } catch (e) {
+                console.log('%c[CMS] Using static fallback content (no home.json or fetch error)', 'color:#64748b');
+            }
+        }
+        
+        window.onload = init;
+    </script>
+
+    <!-- Quick access to CMS (visible in dev / can be removed) -->
+    <a href="/admin/" 
+       class="fixed bottom-4 right-4 bg-slate-800 hover:bg-slate-700 text-xs px-3 py-1.5 rounded-lg border border-slate-600 text-slate-400 hover:text-white z-50"
+       target="_blank" rel="noopener"
+       style="font-family: monospace;">
+        ✎ Edit with CMS
+    </a>
+</body>
+</html>
